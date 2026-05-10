@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Dioxus Documentation (English)",
-  "description": "Official Dioxus framework documentation in English. Dioxus is a Rust framework for building cross-platform apps (web, desktop, mobile) with a single codebase.",
+  "projectTitle": "Dioxus 0.7 Documentation (English)",
+  "description": "Official Dioxus 0.7 framework documentation in English. Dioxus is a Rust framework for building cross-platform apps (web, desktop, mobile) with a single codebase.",
   "folders": ["."],
   "excludeFolders": ["node_modules", "dist", ".astro", "src/components"],
   "excludeFiles": ["CHANGELOG.md", "README.md"],
