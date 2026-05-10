@@ -1,0 +1,158 @@
+# Dioxus Documentation
+
+> Official documentation for Dioxus, a Rust framework for building cross-platform applications (web, desktop, mobile, LiveView) with a single codebase.
+
+## Overview
+
+Dioxus is a React-inspired framework for Rust that enables developers to build user interfaces for multiple platforms using a single codebase. It uses a virtual DOM, reactive signals, and a JSX-like macro called RSX.
+
+## Documentation Structure
+
+### Getting Started
+- [Welcome](getting-started/welcome.md) — Introduction to Dioxus
+- [Core Concepts](getting-started/core-concepts.md) — Key architectural concepts
+- [Guides Overview](getting-started/guides-overview.md) — Available learning paths
+- [Roadmap](getting-started/roadmap.md) — Project roadmap
+
+### Tutorial
+Complete walkthrough for building a "HotDog" fullstack application:
+- [Overview](tutorial/overview.md) — What you will build
+- [New App](tutorial/new-app.md) — Creating a new project
+- [RSX](tutorial/rsx.md) — RSX markup basics
+- [Component](tutorial/component.md) — Building components
+- [State](tutorial/state.md) — Managing state with signals
+- [Data Fetching](tutorial/data-fetching.md) — Fetching data from APIs
+- [Backend](tutorial/backend.md) — Server functions and backend logic
+- [Databases](tutorial/databases.md) — Persisting data with SQLite
+- [Assets](tutorial/assets.md) — Managing static assets
+- [Routing](tutorial/routing.md) — Navigation and routing
+- [Bundle](tutorial/bundle.md) — Bundling for production
+- [Deploy](tutorial/deploy.md) — Deployment strategies
+- [Tooling](tutorial/tooling.md) — Developer tools
+- [Next Steps](tutorial/next-steps.md) — Where to go next
+
+### Essentials
+
+#### Basics
+- [Signals](essentials/basics/signals.md) — Reactive state management
+- [Hooks](essentials/basics/hooks.md) — Using and creating hooks
+- [Effects](essentials/basics/effects.md) — Side effects and memoization
+- [Resources](essentials/basics/resources.md) — Async data fetching
+- [Context](essentials/basics/context.md) — Global state sharing
+- [Collections](essentials/basics/collections.md) — Rendering lists
+- [Event Handlers](essentials/basics/event-handlers.md) — Handling user input
+- [Suspense](essentials/basics/suspense.md) — Async rendering
+- [Error Handling](essentials/basics/error-handling.md) — Managing errors
+- [Reactivity](essentials/basics/reactivity.md) — Reactivity deep dive
+- [Async](essentials/basics/async.md) — Async patterns
+- [Hoisting](essentials/basics/hoisting.md) — Performance optimization
+
+#### UI
+- [RSX](essentials/ui/rsx.md) — RSX markup reference
+- [Elements](essentials/ui/elements.md) — HTML elements
+- [Components](essentials/ui/components.md) — Component patterns
+- [Attributes](essentials/ui/attributes.md) — Element attributes
+- [Styling](essentials/ui/styling.md) — CSS and styling
+- [Conditional Rendering](essentials/ui/conditional.md) — Conditional UI
+- [Iteration](essentials/ui/iteration.md) — Rendering lists
+- [Escape Hatches](essentials/ui/escape.md) — Raw HTML/JS
+- [Assets](essentials/ui/assets.md) — Asset system
+- [Head](essentials/ui/head.md) — Document head management
+- [Hot Reload](essentials/ui/hotreload.md) — Development features
+- [Renderers](essentials/ui/render.md) — Renderer overview
+
+#### Router
+- [Introduction](essentials/router/introduction.md) — Router basics
+- [Routes](essentials/router/routes.md) — Defining routes
+- [Layouts](essentials/router/layouts.md) — Page layouts
+- [Navigation](essentials/router/navigation.md) — Links and navigation
+- [Nested Routes](essentials/router/nested.md) — Route nesting
+- [Redirects](essentials/router/redirects.md) — Redirect handling
+- [Static Generation](essentials/router/static-generation.md) — SSG
+
+#### Fullstack
+- [Project Setup](essentials/fullstack/project-setup.md) — Fullstack configuration
+- [Server Functions](essentials/fullstack/server-functions.md) — Backend functions
+- [Forms](essentials/fullstack/forms.md) — Form handling
+- [SSR](essentials/fullstack/ssr.md) — Server-side rendering
+- [SSG](essentials/fullstack/ssg.md) — Static site generation
+- [Streaming](essentials/fullstack/streaming.md) — Streaming responses
+- [Middleware](essentials/fullstack/middleware.md) — HTTP middleware
+- [Authentication](essentials/fullstack/authentication.md) — Auth patterns
+- [Axum](essentials/fullstack/axum.md) — Axum integration
+- [Native](essentials/fullstack/native.md) — Native backends
+- [Errors](essentials/fullstack/errors.md) — Error handling
+- [WebSockets](essentials/fullstack/websockets.md) — Real-time communication
+- [Streams](essentials/fullstack/streams.md) — Streaming data
+- [Publishing](essentials/fullstack/publishing.md) — Publishing fullstack apps
+
+### Guides
+
+#### Platforms
+- [Web](guides/platforms/web.md) — Web/WASM deployment
+- [Desktop](guides/platforms/desktop.md) — Desktop applications
+- [Mobile](guides/platforms/mobile.md) — iOS/Android
+- [LiveView](guides/platforms/liveview.md) — Server-rendered UIs
+
+#### Tools
+- [Configure](guides/tools/configure.md) — Configuration reference
+- [Creating Apps](guides/tools/creating.md) — Project scaffolding
+- [Translate](guides/tools/translate.md) — Internationalization
+
+#### Testing
+- [Debugging](guides/testing/debugging.md) — Debug techniques
+- [Web Testing](guides/testing/web.md) — Testing web apps
+
+#### Tips
+- [Anti-patterns](guides/tips/antipatterns.md) — Common mistakes
+- [Optimizing](guides/tips/optimizing.md) — Performance tips
+
+#### Utilities
+- [Custom Renderer](guides/utilities/custom-renderer.md) — Building renderers
+- [Eval](guides/utilities/eval.md) — Running JS from Rust
+- [i18n](guides/utilities/i18n.md) — Internationalization
+- [Logging](guides/utilities/logging.md) — Logging setup
+- [SSR](guides/utilities/ssr.md) — SSR utilities
+- [Tailwind](guides/utilities/tailwind.md) — Tailwind CSS integration
+
+### Migration
+- [To 0.7](migration/to-07.md) — Migrating to v0.7
+- [To 0.6](migration/to-06.md) — Migrating to v0.6
+- [To 0.5](migration/to-05.md) — Migrating to v0.5
+- [State](migration/to-05-state.md) — State migration
+- [Props](migration/to-05-props.md) — Props migration
+- [Hooks](migration/to-05-hooks.md) — Hooks migration
+- [Fermi](migration/to-05-fermi.md) — Fermi migration
+
+### Beyond
+- [Contributing](beyond/contributing.md) — How to contribute
+- [Governance](beyond/governance.md) — Project governance
+- [Guiding Principles](beyond/guiding-principles.md) — Design philosophy
+- [Project Structure](beyond/project-structure.md) — Repo layout
+
+## Key Concepts
+
+- **RSX**: JSX-like markup macro for Rust (`rsx! { ... }`)
+- **Signals**: Reactive state primitives (`use_signal`, `use_memo`, `use_effect`)
+- **Components**: Rust functions with `#[component]` returning `Element`
+- **Router**: Type-safe file-system based routing
+- **Fullstack**: Server-side rendering + server functions + SSR/SSG
+- **Asset System**: `manganis` for linker-based asset bundling
+
+## Rules
+
+- Assume readers know Rust basics but are new to Dioxus
+- Always provide complete, compilable code examples
+- Use `{{#include relative/path.rs}}` for external code files
+- Use `inject-dioxus` blocks only for interactive UI demos
+- Link to related sections using relative Markdown links
+- Follow Dioxus patterns: signals for state, effects for side-effects, actions for user interactions
+- Code examples should be production-ready when possible
+
+## Platform Support
+
+- **Web**: WASM target, runs in browsers
+- **Desktop**: WGPU or webview backends (Windows, macOS, Linux)
+- **Mobile**: iOS and Android via native renderers
+- **LiveView**: Server-rendered HTML with minimal JS
+- **Fullstack**: SSR + hydration + server functions
